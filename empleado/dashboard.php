@@ -1,8 +1,8 @@
 <?php
 /**
- * Panel inicial del Empleado.
- * Solo accesible para el rol "empleado".
- * Los datos mostrados se filtran siempre por el empleado autenticado.
+ * Panel inicial del Empleado (Avance 1).
+ * Solo accesible para el rol "empleado" (RNF001).
+ * Los datos mostrados se filtran siempre por el empleado autenticado (RF008).
  */
 declare(strict_types=1);
 
@@ -41,8 +41,8 @@ require __DIR__ . '/../includes/header.php';
     </div>
 </div>
 
-<section class="card">
-    <h2>Próximamente</h2>
-    <p>La creación y consulta de tickets estará disponible en el Avance 2.</p>
-</section>
+<div class="quick">
+    <a class="btn btn--primary" href="<?= e(url('empleado/ticket_nuevo.php')) ?>">+ Crear ticket</a>
+    <a class="btn btn--outline" href="<?= e(url('empleado/tickets.php')) ?>">Ver mis tickets</a>
+</div>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

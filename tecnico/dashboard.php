@@ -49,7 +49,6 @@ require __DIR__ . '/../includes/header.php';
 </div>
 
 <section class="card">
-    <h2>Próximamente</h2>
-    <p>La atención de tickets y el registro de seguimientos estarán disponibles en el Avance 3.</p>
+
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

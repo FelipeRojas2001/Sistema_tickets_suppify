@@ -1,7 +1,7 @@
 <?php
 /**
- * Panel inicial del Administrador.
- * Solo accesible para el rol "administrador".
+ * Panel inicial del Administrador (Avance 1).
+ * Solo accesible para el rol "administrador" (RNF001).
  */
 declare(strict_types=1);
 
@@ -72,8 +72,9 @@ require __DIR__ . '/../includes/header.php';
     </div>
 </div>
 
-<section class="card">
-    <h2>Próximamente</h2>
-    <p>La gestión de empleados, técnicos y tickets estará disponible en el Avance 2.</p>
-</section>
+<div class="quick">
+    <a class="btn btn--primary" href="<?= e(url('admin/usuario_form.php?rol=empleado')) ?>">+ Registrar empleado</a>
+    <a class="btn btn--primary" href="<?= e(url('admin/usuario_form.php?rol=tecnico')) ?>">+ Registrar técnico</a>
+    <a class="btn btn--outline" href="<?= e(url('admin/tickets.php')) ?>">Ver todos los tickets</a>
+</div>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

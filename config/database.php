@@ -5,7 +5,7 @@
  */
 declare(strict_types=1);
 
-const DB_HOST    = '';
+const DB_HOST    = '127.0.0.1';
 const DB_PORT    = '3306';
 const DB_NAME    = 'suppify';
 const DB_USER    = 'root';
@@ -13,7 +13,7 @@ const DB_PASS    = '';
 const DB_CHARSET = 'utf8mb4';
 
 /**
- * Devuelve una única instancia de PDO (patrón singleton simple).
+ * Devuelve una única instancia de PDO.
  */
 function db(): PDO
 {
@@ -29,7 +29,7 @@ function db(): PDO
         $pdo = new PDO($dsn, DB_USER, DB_PASS, [
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            PDO::ATTR_EMULATE_PREPARES   => false, 
+            PDO::ATTR_EMULATE_PREPARES   => false, // sentencias preparadas reales
         ]);
     } catch (PDOException $e) {
         // No se expone información sensible al usuario; se registra en el log de PHP.

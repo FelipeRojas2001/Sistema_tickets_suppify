@@ -268,14 +268,14 @@ function menu_por_rol(string $rol): array
     return match ($rol) {
         ROL_ADMIN => [
             ['texto' => 'Dashboard',          'url' => 'admin/dashboard.php', 'avance' => null],
-            ['texto' => 'Gestionar empleados', 'url' => null, 'avance' => 'Avance 2'],
-            ['texto' => 'Gestionar técnicos',  'url' => null, 'avance' => 'Avance 2'],
-            ['texto' => 'Gestionar tickets',   'url' => null, 'avance' => 'Avance 2'],
+            ['texto' => 'Gestionar empleados', 'url' => 'admin/usuarios.php?rol=empleado', 'avance' => null],
+            ['texto' => 'Gestionar técnicos',  'url' => 'admin/usuarios.php?rol=tecnico',  'avance' => null],
+            ['texto' => 'Tickets',             'url' => 'admin/tickets.php', 'avance' => null],
         ],
         ROL_EMPLEADO => [
             ['texto' => 'Dashboard',        'url' => 'empleado/dashboard.php', 'avance' => null],
-            ['texto' => 'Crear ticket',     'url' => null, 'avance' => 'Avance 2'],
-            ['texto' => 'Mis tickets',      'url' => null, 'avance' => 'Avance 2'],
+            ['texto' => 'Crear ticket',     'url' => 'empleado/ticket_nuevo.php', 'avance' => null],
+            ['texto' => 'Mis tickets',      'url' => 'empleado/tickets.php', 'avance' => null],
         ],
         ROL_TECNICO => [
             ['texto' => 'Dashboard',          'url' => 'tecnico/dashboard.php', 'avance' => null],
