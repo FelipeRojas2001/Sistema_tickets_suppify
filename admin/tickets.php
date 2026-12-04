@@ -1,7 +1,7 @@
 <?php
 /**
  * Consultar todos los tickets (RF006) - Administrador.
- * Filtros GET: estado, asignacion (todos/sin_tecnico), q, p.
+ * Filtros GET: estado, asignacion (todos|sin_tecnico), q, p.
  */
 declare(strict_types=1);
 
@@ -64,8 +64,13 @@ $pageTitle  = 'Tickets';
 $menuActivo = 'admin/tickets.php';
 require __DIR__ . '/../includes/header.php';
 ?>
-<h1>Tickets</h1>
-<p class="lead"><?= $total ?> ticket(s) encontrado(s).</p>
+<div class="page-head">
+    <div>
+        <h1>Tickets</h1>
+        <p class="lead"><?= $total ?> ticket(s) encontrado(s).</p>
+    </div>
+    <a class="btn btn--primary" href="<?= e(url('admin/ticket_form.php')) ?>">+ Crear ticket</a>
+</div>
 
 <form method="get" class="filters" action="<?= e(url('admin/tickets.php')) ?>">
     <input type="search" name="q" value="<?= e($q) ?>" placeholder="Buscar por N.º, título o empleado" maxlength="100">

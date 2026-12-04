@@ -279,8 +279,8 @@ function menu_por_rol(string $rol): array
         ],
         ROL_TECNICO => [
             ['texto' => 'Dashboard',          'url' => 'tecnico/dashboard.php', 'avance' => null],
-            ['texto' => 'Tickets disponibles', 'url' => null, 'avance' => 'Avance 3'],
-            ['texto' => 'Mis tickets asignados', 'url' => null, 'avance' => 'Avance 3'],
+            ['texto' => 'Tickets disponibles', 'url' => 'tecnico/tickets.php', 'avance' => null],
+            ['texto' => 'Mis tickets asignados', 'url' => 'tecnico/mis_tickets.php', 'avance' => null],
         ],
         default => [],
     };

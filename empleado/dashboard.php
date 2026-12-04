@@ -1,6 +1,5 @@
 <?php
 /**
- * Panel inicial del Empleado (Avance 1).
  * Solo accesible para el rol "empleado" (RNF001).
  * Los datos mostrados se filtran siempre por el empleado autenticado (RF008).
  */

@@ -1,6 +1,5 @@
 <?php
 /**
- * Panel inicial del Administrador (Avance 1).
  * Solo accesible para el rol "administrador" (RNF001).
  */
 declare(strict_types=1);

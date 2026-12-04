@@ -1,8 +1,6 @@
 <?php
 /**
  * Registrar (RF002, RF003) y modificar (RF004) empleados y técnicos.
- *   Nuevo:  usuario_form.php?rol=empleado|tecnico
- *   Editar: usuario_form.php?id=N
  */
 declare(strict_types=1);
 

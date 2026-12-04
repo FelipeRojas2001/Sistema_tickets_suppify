@@ -1,6 +1,5 @@
 <?php
 /**
- * Panel inicial del Técnico (Avance 1).
  * Solo accesible para el rol "tecnico" (RNF001).
  */
 declare(strict_types=1);
@@ -48,7 +47,8 @@ require __DIR__ . '/../includes/header.php';
     </div>
 </div>
 
-<section class="card">
-
-</section>
+<div class="quick">
+    <a class="btn btn--primary" href="<?= e(url('tecnico/tickets.php')) ?>">Ver tickets disponibles</a>
+    <a class="btn btn--outline" href="<?= e(url('tecnico/mis_tickets.php')) ?>">Mis tickets asignados</a>
+</div>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

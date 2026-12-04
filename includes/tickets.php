@@ -96,3 +96,20 @@ function seguimientos_de_ticket(int $idTicket): array
     $stmt->execute([':id' => $idTicket]);
     return $stmt->fetchAll();
 }
+
+/** Modifica título y descripción de un ticket que aún no está resuelto (RF006). */
+function actualizar_ticket(int $idTicket, string $titulo, string $descripcion): bool
+{
+    $stmt = db()->prepare(
+        "UPDATE tickets SET titulo = :t, descripcion = :d
+          WHERE id_ticket = :id AND estado <> 'resuelto'"
+    );
+    $stmt->execute([':t' => $titulo, ':d' => $descripcion, ':id' => $idTicket]);
+    // rowCount() es 0 si no hubo cambios; se confirma que el ticket sigue sin resolver
+    return (int) valor_simple("SELECT COUNT(*) FROM tickets WHERE id_ticket = {$idTicket} AND estado <> 'resuelto'") === 1;
+}
+
+function valor_simple(string $sql)
+{
+    return db()->query($sql)->fetchColumn();
+}

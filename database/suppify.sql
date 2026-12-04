@@ -101,6 +101,7 @@ INSERT INTO roles (id_rol, nombre, descripcion) VALUES
 -- Datos iniciales: usuarios de prueba (contraseñas con password_hash)
 --   Administrador -> cédula 123456789 | contraseña Admin123*
 --   Empleado      -> cédula 102030405 | contraseña Empleado123*
+--   Empleado2     -> cédula 112233445 | contraseña Empleado123*
 --   Técnico       -> cédula 112131415 | contraseña Tecnico123*
 --   Técnico x     -> cédula 122232425 | contraseña Tecnico123*
 -- ---------------------------------------------------------------------
