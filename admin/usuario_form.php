@@ -86,7 +86,13 @@ require __DIR__ . '/../includes/header.php';
 
         <div class="field <?= isset($errores['cedula']) ? 'has-error' : '' ?>">
             <label for="cedula">Número de cédula</label>
-            <input type="text" id="cedula" name="cedula" value="<?= e($valores['cedula']) ?>" maxlength="25" required>
+            <input type="number" id="cedula" name="cedula" value="<?= e($valores['cedula']) ?>" maxlength="25" required>
+            <script>
+                const input = document.getElementById("cedula");
+                input.addEventListener("input", () => {
+                    input.value = input.value.replace(/\D/g, "");
+                });
+            </script>
             <?php if (isset($errores['cedula'])): ?><small class="error"><?= e($errores['cedula']) ?></small><?php endif; ?>
         </div>
 
