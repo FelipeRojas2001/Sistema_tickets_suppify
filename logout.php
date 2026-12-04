@@ -11,7 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_valido($_POST['csrf'] ?? null)
     cerrar_sesion();
     session_start();
     flash('success', 'Sesión cerrada correctamente.');
-    redirigir('login.php');
+    redirigir('index.php');
 }
 
 // Cualquier otro acceso (GET) simplemente regresa al inicio.

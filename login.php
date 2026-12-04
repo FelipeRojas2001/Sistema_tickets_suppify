@@ -79,7 +79,7 @@ require __DIR__ . '/includes/header.php';
 <main class="content content--center">
     <section class="card card--login">
         <div class="login__brand">
-            <span class="brand brand--lg">Supp<span>ify</span></span>
+            <a href="index.php" class="brand brand--lg" style="text-decoration: none;">Suppi<span>fy</span></a>
             <p>Sistema de gestión de tickets de soporte técnico</p>
         </div>
 
